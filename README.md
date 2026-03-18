@@ -1,7 +1,7 @@
  Autonomous Research Agent
  # Autonomous Research Agent Visualization
 
-![Autonomous Research Agent](a_digital_illustration_in_a_futuristic_cyberpunk.png)
+![Autonomous Research Agent](auto ai image.png)
  Project Overview:
 
 The Autonomous Research Agent is an Agentic AI system that can:
