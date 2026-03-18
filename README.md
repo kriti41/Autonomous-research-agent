@@ -1,4 +1,7 @@
  Autonomous Research Agent
+ # Autonomous Research Agent Visualization
+
+![Autonomous Research Agent](a_digital_illustration_in_a_futuristic_cyberpunk.png)
  Project Overview:
 
 The Autonomous Research Agent is an Agentic AI system that can:
@@ -64,7 +67,7 @@ PDF Loader	PyMuPDF
 UI	Gradio
 Language	Python
 
-Workflow Explaination
+Workflow Explanation
 1. Paper Search
 
 Uses:
